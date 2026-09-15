@@ -1,0 +1,33 @@
+#Owner:
+#  tabprefix: "&0&l[&a&lOwner&0&l] &a"
+#  tagprefix: "&2&lOwner &a"
+
+# Твои настроенные группы
+admin:
+  tabprefix: "&d[✦] &5"
+  tagprefix: "&d[✦] &5"
+  tabsuffix: " &8| %player_world%"
+
+mod:
+  tabprefix: "&b[⚔] &3"
+  tagprefix: "&b[⚔] &3"
+  tabsuffix: " &8| %player_world%"
+
+default:
+  tabprefix: "&8[&e👤&8] &e"
+  tagprefix: "&8[&e👤&8] &e"
+  tabsuffix: " &8| %player_world%"
+
+ # default settings for all groups
+_DEFAULT_:
+  tabprefix: "%luckperms-prefix%"
+  tagprefix: "%luckperms-prefix%"
+  customtabname: "%player%"
+  tabsuffix: " &8| %player_world%"
+  tagsuffix: "%luckperms-suffix%"
+
+per-world:
+  world1:
+    Owner:
+      tabprefix: "&0&l[&a&lOwner&0&l] &a"
+      tagprefix: "&2&lOwner &a"

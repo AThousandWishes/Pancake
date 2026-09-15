@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 87.117.56.223
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1770680110133
+  login: 1770677232599
+money: '0'
+last-account-name: hhaty
+logoutlocation:
+  world: 018a8710-4cfc-4ae6-b7a2-3e9100baaa44
+  world-name: world
+  x: -155.20300104671898
+  y: 64.0
+  z: -188.11065664821183
+  yaw: 67.51904296875
+  pitch: 23.056535720825195

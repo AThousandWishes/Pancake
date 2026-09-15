@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 94.77.147.139
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1771670003877
+  login: 1771667525504
+money: '0'
+last-account-name: whiteee
+logoutlocation:
+  world: 018a8710-4cfc-4ae6-b7a2-3e9100baaa44
+  world-name: world
+  x: -535.6010723373298
+  y: 63.0
+  z: -4056.5379539165338
+  yaw: 63.76318359375
+  pitch: 27.149991989135742

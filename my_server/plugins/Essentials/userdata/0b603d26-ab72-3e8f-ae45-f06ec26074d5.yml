@@ -1,0 +1,46 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 94.77.146.150
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768985000411
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1773158336971
+  login: 1773158211497
+money: '0'
+last-account-name: g_lazy99
+logoutlocation:
+  world: 018a8710-4cfc-4ae6-b7a2-3e9100baaa44
+  world-name: world
+  x: -523.0669717887107
+  y: 64.0
+  z: -4027.68121247671
+  yaw: -76.7989730834961
+  pitch: 53.70006561279297
+mail:
+- legacy: false
+  read: true
+  message: да
+  sender-name: g_lazy99
+  sender-uuid: 0b603d26-ab72-3e8f-ae45-f06ec26074d5
+  timestamp: 1768679273905
+  expire: 0
+lastlocation:
+  world: 018a8710-4cfc-4ae6-b7a2-3e9100baaa44
+  world-name: world
+  x: -4977.3614750457955
+  y: 77.02186222659473
+  z: 4957.1976668244215
+  yaw: -131.3583526611328
+  pitch: 27.299991607666016

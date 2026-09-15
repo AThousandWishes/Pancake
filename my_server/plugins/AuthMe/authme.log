@@ -1,0 +1,1633 @@
+[01-18 06:23:32]: [INFO] Created column 'regdate' and set the current timestamp, 1768706612979, to all 0 rows
+[01-18 06:23:33]: [INFO] SQLite Setup finished
+[01-18 06:23:33]: [INFO] Hooked into LuckPerms!
+[01-18 06:23:33]: [INFO] Hooked successfully into Essentials
+[01-18 06:23:33]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-18 06:23:33]: [WARN] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[01-18 06:23:33]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-18 06:23:36]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[01-18 06:23:36]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[01-18 06:23:36]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[01-18 06:23:36]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+[01-18 06:23:36]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[01-18 06:26:38]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-18 06:35:22]: [INFO] SQLite Setup finished
+[01-18 06:35:22]: [INFO] Hooked into LuckPerms!
+[01-18 06:35:22]: [INFO] Hooked successfully into Essentials
+[01-18 06:35:22]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-18 06:35:22]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-18 06:35:23]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[01-18 06:35:23]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[01-18 06:35:23]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[01-18 06:35:23]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+[01-18 06:35:23]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[01-18 06:40:44]: [INFO] CONSOLE registered g_lazy99
+[01-18 06:41:10]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 06:57:20]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 07:49:12]: [INFO] Rcon registered g_lazy99
+[01-18 07:50:34]: [INFO] g_lazy99 was unregistered by Rcon
+[01-18 07:52:01]: [INFO] CONSOLE registered g_lazy99
+[01-18 07:52:16]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 07:58:26]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 08:02:16]: [INFO] Rcon registered g_lazy99
+[01-18 08:02:48]: [INFO] Rcon changed password of g_lazy99
+[01-18 08:02:49]: [INFO] g_lazy99 was unregistered by Rcon
+[01-18 08:02:50]: [INFO] Rcon registered g_lazy99
+[01-18 08:06:15]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 08:07:02]: [INFO] Rcon registered g_lazy99
+[01-18 08:07:10]: [INFO] Rcon changed password of g_lazy99
+[01-18 08:07:46]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 08:21:24]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 08:22:10]: [INFO] Rcon registered g_lazy99
+[01-18 08:22:28]: [INFO] Rcon changed password of g_lazy99
+[01-18 08:29:23]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 08:30:02]: [INFO] Rcon registered g_lazy99
+[01-18 08:30:10]: [INFO] Rcon changed password of g_lazy99
+[01-18 08:33:11]: [INFO] Rcon changed password of g_lazy99
+[01-18 08:46:47]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 08:49:02]: [INFO] Rcon registered g_lazy99
+[01-18 09:02:45]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 09:03:47]: [INFO] Rcon registered g_lazy99
+[01-18 09:07:12]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 09:07:33]: [INFO] Rcon registered g_lazy99
+[01-18 09:14:01]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 13:35:21]: [INFO] SQLite Setup finished
+[01-18 13:35:21]: [INFO] Hooked into LuckPerms!
+[01-18 13:35:21]: [INFO] Hooked successfully into Essentials
+[01-18 13:35:21]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-18 13:35:21]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-18 13:35:22]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[01-18 13:35:22]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[01-18 13:35:22]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[01-18 13:35:22]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+[01-18 13:35:22]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[01-18 13:38:23]: [INFO] Rcon registered g_lazy99
+[01-18 13:39:44]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 13:40:29]: [INFO] Rcon changed password of g_lazy99
+[01-18 13:40:49]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 13:51:37]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 13:52:44]: [INFO] Rcon registered g_lazy99
+[01-18 13:53:39]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 13:53:56]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 13:54:08]: [INFO] Rcon changed password of g_lazy99
+[01-18 13:54:25]: [FINE] g_lazy99 used the wrong password
+[01-18 13:54:36]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 13:56:49]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 13:57:06]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 14:16:47]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 14:52:21]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-18 14:52:47]: [INFO] SQLite Setup finished
+[01-18 14:52:47]: [INFO] Hooked into LuckPerms!
+[01-18 14:52:47]: [INFO] Hooked successfully into Essentials
+[01-18 14:52:47]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-18 14:52:47]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-18 14:52:48]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[01-18 14:52:48]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[01-18 14:52:48]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[01-18 14:52:48]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+[01-18 14:52:48]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[01-18 14:52:58]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 19:20:40]: [INFO] SQLite Setup finished
+[01-18 19:20:40]: [INFO] Hooked into LuckPerms!
+[01-18 19:20:40]: [INFO] Hooked successfully into Essentials
+[01-18 19:20:40]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-18 19:20:40]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-18 19:20:41]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[01-18 19:20:41]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[01-18 19:20:41]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[01-18 19:20:41]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+[01-18 19:20:41]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[01-18 19:21:20]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 19:45:33]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 19:45:46]: [INFO] Rcon changed password of g_lazy99
+[01-18 19:45:59]: [FINE] g_lazy99 used the wrong password
+[01-18 19:46:12]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 19:58:06]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 19:58:57]: [INFO] Rcon registered g_lazy99
+[01-18 19:59:39]: [FINE] g_lazy99 used the wrong password
+[01-18 19:59:57]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 20:04:57]: [INFO] CONSOLE registered test_player
+[01-18 20:06:46]: [FINE] The user test_player has 2 accounts:
+[01-18 20:06:46]: [FINE] §7§ag_lazy99§7, §atest_player§7.
+[01-18 20:06:46]: [FINE] test_player logged in 192.168.0.5
+[01-18 20:23:44]: [FINE] The user test_player has 2 accounts:
+[01-18 20:23:44]: [FINE] §7§ag_lazy99§7, §atest_player§7.
+[01-18 20:23:44]: [FINE] test_player logged in 192.168.0.5
+[01-18 20:27:11]: [FINE] The user test_player has 2 accounts:
+[01-18 20:27:11]: [FINE] §7§ag_lazy99§7, §atest_player§7.
+[01-18 20:27:11]: [FINE] test_player logged in 192.168.0.5
+[01-18 20:35:14]: [FINE] The user test_player has 2 accounts:
+[01-18 20:35:14]: [FINE] §7§ag_lazy99§7, §atest_player§7.
+[01-18 20:35:14]: [FINE] test_player logged in 192.168.0.5
+[01-18 20:41:18]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-18 20:54:48]: [INFO] SQLite Setup finished
+[01-18 20:54:49]: [INFO] Hooked into LuckPerms!
+[01-18 20:54:49]: [INFO] Hooked successfully into Essentials
+[01-18 20:54:49]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-18 20:54:49]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-18 20:54:50]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[01-18 20:54:50]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[01-18 20:54:50]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[01-18 20:54:50]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+[01-18 20:54:50]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[01-18 20:56:44]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 20:58:36]: [INFO] Rcon registered g_lazy99
+[01-18 20:59:20]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 20:59:20]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 20:59:20]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 21:04:23]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 21:14:52]: [INFO] Rcon registered g_lazy99
+[01-18 21:15:38]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 21:15:38]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 21:15:38]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 21:19:24]: [INFO] Rcon changed password of g_lazy99
+[01-18 21:20:02]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 21:20:02]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 21:20:02]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 21:21:15]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 21:21:15]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 21:21:15]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 21:23:06]: [FINE] The user test_player has 2 accounts:
+[01-18 21:23:06]: [FINE] §7§atest_player§7, §ag_lazy99§7.
+[01-18 21:23:06]: [FINE] test_player logged in 192.168.0.5
+[01-18 21:43:54]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 21:45:16]: [INFO] Rcon registered g_lazy99
+[01-18 21:49:00]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 21:55:19]: [INFO] Rcon registered g_lazy99
+[01-18 21:55:49]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 21:55:49]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 21:55:49]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 21:56:05]: [INFO] Rcon changed password of g_lazy99
+[01-18 21:56:44]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 21:56:44]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 21:56:44]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 21:59:05]: [INFO] Rcon registered aooowishes
+[01-18 22:00:15]: [FINE] The user test_player has 2 accounts:
+[01-18 22:00:15]: [FINE] §7§atest_player§7, §ag_lazy99§7.
+[01-18 22:00:15]: [FINE] test_player logged in 192.168.0.5
+[01-18 22:09:58]: [FINE] The user test_player has 2 accounts:
+[01-18 22:09:58]: [FINE] §7§atest_player§7, §ag_lazy99§7.
+[01-18 22:09:58]: [FINE] test_player logged in 192.168.0.5
+[01-18 22:10:16]: [INFO] Rcon changed password of g_lazy99
+[01-18 22:18:33]: [INFO] Rcon changed password of g_lazy99
+[01-18 22:18:49]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 22:18:49]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 22:18:49]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 22:20:10]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 22:20:10]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 22:20:10]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 22:20:23]: [FINE] The user test_player has 2 accounts:
+[01-18 22:20:23]: [FINE] §7§atest_player§7, §ag_lazy99§7.
+[01-18 22:20:23]: [FINE] test_player logged in 192.168.0.5
+[01-18 22:21:35]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 22:23:24]: [INFO] Rcon registered g_lazy99
+[01-18 22:23:57]: [FINE] test_player used the wrong password
+[01-18 22:24:19]: [FINE] g_lazy99 used the wrong password
+[01-18 22:24:37]: [FINE] g_lazy99 used the wrong password
+[01-18 22:24:48]: [FINE] g_lazy99 used the wrong password
+[01-18 22:24:57]: [INFO] Rcon changed password of g_lazy99
+[01-18 22:25:07]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 22:25:07]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 22:25:07]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 22:26:25]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-18 22:27:04]: [INFO] Rcon registered g_lazy99
+[01-18 22:27:37]: [FINE] The user g_lazy99 has 2 accounts:
+[01-18 22:27:37]: [FINE] §7test_player, §ag_lazy99§7.
+[01-18 22:27:37]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-18 22:29:54]: [FINE] The user test_player has 2 accounts:
+[01-18 22:29:54]: [FINE] §7§atest_player§7, g_lazy99.
+[01-18 22:29:54]: [FINE] test_player logged in 192.168.0.5
+[01-18 22:38:03]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-19 01:23:12]: [INFO] SQLite Setup finished
+[01-19 01:23:12]: [INFO] Hooked into LuckPerms!
+[01-19 01:23:12]: [INFO] Hooked successfully into Essentials
+[01-19 01:23:12]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-19 01:23:12]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-19 01:23:13]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[01-19 01:23:13]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[01-19 01:23:13]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[01-19 01:23:13]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+[01-19 01:23:13]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[01-19 01:30:51]: [FINE] g_lazy99 used the wrong password
+[01-19 01:32:17]: [FINE] g_lazy99 used the wrong password
+[01-19 01:32:27]: [INFO] Rcon changed password of g_lazy99
+[01-19 01:32:32]: [FINE] The user g_lazy99 has 2 accounts:
+[01-19 01:32:32]: [FINE] §7test_player, §ag_lazy99§7.
+[01-19 01:32:32]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-19 20:18:46]: [INFO] SQLite Setup finished
+[01-19 20:18:46]: [INFO] Hooked into LuckPerms!
+[01-19 20:18:46]: [INFO] Hooked successfully into Essentials
+[01-19 20:18:46]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-19 20:18:46]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-19 20:18:48]: [INFO] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[01-19 20:18:48]: [WARN] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[01-19 20:18:48]: [INFO] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[01-19 20:18:48]: [WARN] Could not download GeoLiteAPI database [FileNotFoundException]: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+[01-19 20:18:48]: java.io.FileNotFoundException: plugins\AuthMe\GeoLite2-Country.mmdb (Не удается найти указанный файл)
+	at java.base/java.io.RandomAccessFile.open0(Native Method)
+	at java.base/java.io.RandomAccessFile.open(RandomAccessFile.java:356)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:273)
+	at java.base/java.io.RandomAccessFile.<init>(RandomAccessFile.java:223)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.BufferHolder.<init>(BufferHolder.java:20)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.libs.com.maxmind.db.Reader.<init>(Reader.java:121)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.startReading(GeoIpService.java:179)
+	at AuthMe-5.6.0.jar//fr.xephi.authme.service.GeoIpService.updateDatabase(GeoIpService.java:150)
+	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[01-19 20:18:57]: [FINE] The user g_lazy99 has 2 accounts:
+[01-19 20:18:57]: [FINE] §7test_player, §ag_lazy99§7.
+[01-19 20:18:57]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-19 20:26:20]: [INFO] Unhooked from Permissions!
+[01-19 20:26:20]: [INFO] Hooked into LuckPerms!
+[01-19 20:26:20]: [INFO] SQLite Setup finished
+[01-19 20:26:20]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-19 20:26:24]: [FINE] The user g_lazy99 has 2 accounts:
+[01-19 20:26:24]: [FINE] §7test_player, §ag_lazy99§7.
+[01-19 20:26:24]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-19 20:26:39]: [FINE] The user g_lazy99 has 2 accounts:
+[01-19 20:26:39]: [FINE] §7test_player, §ag_lazy99§7.
+[01-19 20:26:39]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-19 20:26:55]: [INFO] Unhooked from Permissions!
+[01-19 20:26:55]: [INFO] Hooked into LuckPerms!
+[01-19 20:26:55]: [INFO] SQLite Setup finished
+[01-19 20:26:55]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-19 20:27:09]: [FINE] The user g_lazy99 has 2 accounts:
+[01-19 20:27:09]: [FINE] §7test_player, §ag_lazy99§7.
+[01-19 20:27:09]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-19 21:01:49]: [FINE] The user g_lazy99 has 2 accounts:
+[01-19 21:01:49]: [FINE] §7test_player, §ag_lazy99§7.
+[01-19 21:01:49]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-19 21:48:29]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-19 21:48:54]: [INFO] SQLite Setup finished
+[01-19 21:48:54]: [INFO] Hooked into LuckPerms!
+[01-19 21:48:54]: [INFO] Hooked successfully into Essentials
+[01-19 21:48:54]: [INFO] Essentials spawn file not found: 'H:\server\plugins\Essentials\spawn.yml'
+[01-19 21:48:54]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-19 21:49:30]: [FINE] The user g_lazy99 has 2 accounts:
+[01-19 21:49:30]: [FINE] §7test_player, §ag_lazy99§7.
+[01-19 21:49:30]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-20 22:59:36]: [INFO] SQLite Setup finished
+[01-20 22:59:36]: [INFO] Hooked into LuckPerms!
+[01-20 22:59:36]: [INFO] Hooked successfully into Essentials
+[01-20 22:59:36]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-20 22:59:36]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-20 23:00:40]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-20 23:07:49]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-20 23:17:10]: [INFO] SQLite Setup finished
+[01-20 23:17:10]: [INFO] Hooked into LuckPerms!
+[01-20 23:17:10]: [INFO] Hooked successfully into Essentials
+[01-20 23:17:10]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-20 23:17:10]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-20 23:17:55]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-20 23:21:29]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-20 23:38:11]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 01:24:51]: [INFO] SQLite Setup finished
+[01-21 01:24:51]: [INFO] Hooked into LuckPerms!
+[01-21 01:24:52]: [INFO] Hooked successfully into Essentials
+[01-21 01:24:52]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 01:24:52]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 01:25:16]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 01:25:51]: [INFO] SQLite Setup finished
+[01-21 01:25:51]: [INFO] Hooked into LuckPerms!
+[01-21 01:25:51]: [INFO] Hooked successfully into Essentials
+[01-21 01:25:51]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 01:25:51]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 01:25:52]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 01:28:40]: [INFO] SQLite Setup finished
+[01-21 01:28:40]: [INFO] Hooked into LuckPerms!
+[01-21 01:28:40]: [INFO] Hooked successfully into Essentials
+[01-21 01:28:40]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 01:28:40]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 01:31:03]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 01:32:35]: [INFO] SQLite Setup finished
+[01-21 01:32:35]: [INFO] Hooked into LuckPerms!
+[01-21 01:32:35]: [INFO] Hooked successfully into Essentials
+[01-21 01:32:35]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 01:32:35]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 01:34:23]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 01:35:32]: [INFO] SQLite Setup finished
+[01-21 01:35:32]: [INFO] Hooked into LuckPerms!
+[01-21 01:35:32]: [INFO] Hooked successfully into Essentials
+[01-21 01:35:32]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 01:35:32]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 01:48:12]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 02:23:40]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 02:24:26]: [INFO] SQLite Setup finished
+[01-21 02:24:26]: [INFO] Hooked into LuckPerms!
+[01-21 02:24:26]: [INFO] Hooked successfully into Essentials
+[01-21 02:24:26]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 02:24:26]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 02:24:56]: [INFO] g_lazy99 was unregistered by CONSOLE
+[01-21 02:25:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 02:25:34]: [INFO] SQLite Setup finished
+[01-21 02:25:34]: [INFO] Hooked into LuckPerms!
+[01-21 02:25:34]: [INFO] Hooked successfully into Essentials
+[01-21 02:25:34]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 02:25:35]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 03:06:03]: [INFO] Rcon registered g_lazy99
+[01-21 03:07:54]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 03:34:54]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 03:42:29]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 04:05:39]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 06:16:01]: [INFO] Rcon registered whiteee
+[01-21 09:13:38]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 09:20:08]: [INFO] SQLite Setup finished
+[01-21 09:20:08]: [INFO] Hooked into LuckPerms!
+[01-21 09:20:08]: [INFO] Hooked successfully into Essentials
+[01-21 09:20:08]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 09:20:08]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 09:22:22]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 09:23:20]: [INFO] SQLite Setup finished
+[01-21 09:23:20]: [INFO] Hooked into LuckPerms!
+[01-21 09:23:20]: [INFO] Hooked successfully into Essentials
+[01-21 09:23:20]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 09:23:20]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 09:28:36]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 09:32:04]: [INFO] SQLite Setup finished
+[01-21 09:32:04]: [INFO] Hooked into LuckPerms!
+[01-21 09:32:04]: [INFO] Hooked successfully into Essentials
+[01-21 09:32:04]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 09:32:04]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 09:44:23]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 09:53:09]: [INFO] SQLite Setup finished
+[01-21 09:53:09]: [INFO] Hooked into LuckPerms!
+[01-21 09:53:09]: [INFO] Hooked successfully into Essentials
+[01-21 09:53:09]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 09:53:09]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 09:54:15]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 10:15:52]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 10:16:21]: [INFO] SQLite Setup finished
+[01-21 10:16:21]: [INFO] Hooked into LuckPerms!
+[01-21 10:16:21]: [INFO] Hooked successfully into Essentials
+[01-21 10:16:21]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 10:16:22]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 10:21:37]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 10:22:04]: [INFO] SQLite Setup finished
+[01-21 10:22:04]: [INFO] Hooked into LuckPerms!
+[01-21 10:22:04]: [INFO] Hooked successfully into Essentials
+[01-21 10:22:04]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 10:22:04]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 10:22:58]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 10:23:27]: [INFO] SQLite Setup finished
+[01-21 10:23:27]: [INFO] Hooked into LuckPerms!
+[01-21 10:23:27]: [INFO] Hooked successfully into Essentials
+[01-21 10:23:27]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 10:23:27]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 10:25:21]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 10:25:49]: [INFO] SQLite Setup finished
+[01-21 10:25:49]: [INFO] Hooked into LuckPerms!
+[01-21 10:25:49]: [INFO] Hooked successfully into Essentials
+[01-21 10:25:49]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 10:25:49]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 10:32:07]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 10:42:11]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 11:25:44]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 18:38:38]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-21 18:39:07]: [INFO] SQLite Setup finished
+[01-21 18:39:07]: [INFO] Hooked into LuckPerms!
+[01-21 18:39:08]: [INFO] Hooked successfully into Essentials
+[01-21 18:39:08]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-21 18:39:08]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-21 18:46:18]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-21 20:57:23]: [INFO] Rcon registered taras_utka
+[01-21 21:03:36]: [FINE] The user taras_utka has 2 accounts:
+[01-21 21:03:36]: [FINE] §7g_lazy99, §ataras_utka§7.
+[01-21 21:03:36]: [FINE] taras_utka logged in 127.0.0.1
+[01-21 21:15:21]: [FINE] The user g_lazy99 has 2 accounts:
+[01-21 21:15:21]: [FINE] §7§ag_lazy99§7, §ataras_utka§7.
+[01-21 21:15:21]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-22 03:46:00]: [FINE] The user g_lazy99 has 2 accounts:
+[01-22 03:46:00]: [FINE] §7§ag_lazy99§7, taras_utka.
+[01-22 03:46:00]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-22 03:48:30]: [FINE] aooowishes used the wrong password
+[01-22 03:48:43]: [FINE] aooowishes used the wrong password
+[01-22 03:49:08]: [INFO] Rcon changed password of aooowishes
+[01-22 03:49:18]: [FINE] The user aooowishes has 3 accounts:
+[01-22 03:49:18]: [FINE] §7§aaooowishes§7, g_lazy99, taras_utka.
+[01-22 03:49:18]: [FINE] aooowishes logged in 127.0.0.1
+[01-22 03:53:15]: [FINE] The user aooowishes has 3 accounts:
+[01-22 03:53:15]: [FINE] §7§aaooowishes§7, g_lazy99, taras_utka.
+[01-22 03:53:15]: [FINE] aooowishes logged in 127.0.0.1
+[01-22 03:54:47]: [FINE] The user g_lazy99 has 3 accounts:
+[01-22 03:54:47]: [FINE] §7§aaooowishes§7, §ag_lazy99§7, taras_utka.
+[01-22 03:54:47]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-22 07:51:13]: [FINE] g_lazy99 used the wrong password
+[01-22 07:51:18]: [FINE] g_lazy99 used the wrong password
+[01-22 07:51:38]: [FINE] The user g_lazy99 has 3 accounts:
+[01-22 07:51:38]: [FINE] §7aooowishes, §ag_lazy99§7, taras_utka.
+[01-22 07:51:38]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-22 08:52:22]: [FINE] The user g_lazy99 has 3 accounts:
+[01-22 08:52:22]: [FINE] §7aooowishes, §ag_lazy99§7, taras_utka.
+[01-22 08:52:22]: [FINE] g_lazy99 logged in 127.0.0.1
+[01-23 06:58:29]: [FINE] The user g_lazy99 has 2 accounts:
+[01-23 06:58:29]: [FINE] §7test_player, §ag_lazy99§7.
+[01-23 06:58:29]: [FINE] g_lazy99 logged in 192.168.0.5
+[01-23 07:02:53]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-23 07:03:23]: [INFO] SQLite Setup finished
+[01-23 07:03:23]: [INFO] Hooked into LuckPerms!
+[01-23 07:03:23]: [INFO] Hooked successfully into Essentials
+[01-23 07:03:23]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-23 07:03:23]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-23 07:03:42]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-23 07:04:11]: [INFO] SQLite Setup finished
+[01-23 07:04:11]: [INFO] Hooked into LuckPerms!
+[01-23 07:04:11]: [INFO] Hooked successfully into Essentials
+[01-23 07:04:11]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-23 07:04:11]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-23 07:08:10]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-23 07:08:41]: [INFO] SQLite Setup finished
+[01-23 07:08:41]: [INFO] Hooked into LuckPerms!
+[01-23 07:08:41]: [INFO] Hooked successfully into Essentials
+[01-23 07:08:41]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-23 07:08:41]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-23 07:12:10]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-23 07:12:38]: [INFO] SQLite Setup finished
+[01-23 07:12:38]: [INFO] Hooked into LuckPerms!
+[01-23 07:12:38]: [INFO] Hooked successfully into Essentials
+[01-23 07:12:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-23 07:12:39]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-23 07:29:01]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-23 07:29:28]: [INFO] SQLite Setup finished
+[01-23 07:29:28]: [INFO] Hooked into LuckPerms!
+[01-23 07:29:28]: [INFO] Hooked successfully into Essentials
+[01-23 07:29:28]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-23 07:29:28]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-23 07:34:25]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-23 07:34:52]: [INFO] SQLite Setup finished
+[01-23 07:34:52]: [INFO] Hooked into LuckPerms!
+[01-23 07:34:52]: [INFO] Hooked successfully into Essentials
+[01-23 07:34:52]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-23 07:34:52]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-23 07:35:25]: [FINE] g_lazy99 logged in 94.77.144.0
+[01-23 07:40:56]: [FINE] g_lazy99 logged in 94.77.144.0
+[01-23 08:07:53]: [FINE] g_lazy99 logged in 94.77.144.0
+[01-23 13:58:40]: [FINE] aooowishes used the wrong password
+[01-23 13:58:45]: [FINE] The user aooowishes has 2 accounts:
+[01-23 13:58:45]: [FINE] §7§aaooowishes§7, g_lazy99.
+[01-23 13:58:45]: [FINE] aooowishes logged in 94.77.144.0
+[01-23 21:07:33]: [FINE] The user aooowishes has 2 accounts:
+[01-23 21:07:33]: [FINE] §7§aaooowishes§7, g_lazy99.
+[01-23 21:07:33]: [FINE] aooowishes logged in 94.77.144.0
+[01-23 22:38:29]: [FINE] The user aooowishes has 2 accounts:
+[01-23 22:38:29]: [FINE] §7§aaooowishes§7, g_lazy99.
+[01-23 22:38:29]: [FINE] aooowishes logged in 94.77.144.0
+[01-24 01:53:22]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-24 01:54:17]: [INFO] SQLite Setup finished
+[01-24 01:54:17]: [INFO] Not hooking into LuckPerms because it's disabled!
+[01-24 01:54:17]: [INFO] Not hooking into Vault because it's disabled!
+[01-24 01:54:17]: [INFO] No supported permissions system found! Permissions are disabled!
+[01-24 01:54:17]: [INFO] Hooked successfully into Essentials
+[01-24 01:54:17]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-24 01:54:17]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-24 02:33:30]: [INFO] SQLite Setup finished
+[01-24 02:33:30]: [INFO] Hooked into LuckPerms!
+[01-24 02:33:30]: [INFO] Hooked successfully into Essentials
+[01-24 02:33:30]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-24 02:33:30]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-24 03:03:12]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-24 03:03:38]: [INFO] SQLite Setup finished
+[01-24 03:03:38]: [INFO] Hooked into LuckPerms!
+[01-24 03:03:38]: [INFO] Hooked successfully into Essentials
+[01-24 03:03:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-24 03:03:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-24 12:51:41]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-24 12:52:42]: [INFO] SQLite Setup finished
+[01-24 12:52:42]: [INFO] Hooked into LuckPerms!
+[01-24 12:52:42]: [INFO] Hooked successfully into Essentials
+[01-24 12:52:42]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-24 12:52:42]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-24 12:55:26]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-24 12:55:54]: [INFO] SQLite Setup finished
+[01-24 12:55:54]: [INFO] Hooked into LuckPerms!
+[01-24 12:55:54]: [INFO] Hooked successfully into Essentials
+[01-24 12:55:54]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-24 12:55:55]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-24 12:56:05]: [FINE] The user aooowishes has 2 accounts:
+[01-24 12:56:05]: [FINE] §7§aaooowishes§7, g_lazy99.
+[01-24 12:56:05]: [FINE] aooowishes logged in 94.77.144.0
+[01-25 03:20:06]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-25 03:20:33]: [INFO] SQLite Setup finished
+[01-25 03:20:33]: [INFO] Hooked into LuckPerms!
+[01-25 03:20:33]: [INFO] Hooked successfully into Essentials
+[01-25 03:20:33]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-25 03:20:34]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-25 03:32:02]: [INFO] SQLite Setup finished
+[01-25 03:32:03]: [INFO] Hooked into LuckPerms!
+[01-25 03:32:03]: [INFO] Hooked successfully into Essentials
+[01-25 03:32:03]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-25 03:32:03]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+                                                        [01-25 03:34:41]: [INFO] SQLite Setup finished
+[01-25 03:34:41]: [INFO] Hooked into LuckPerms!
+[01-25 03:34:41]: [INFO] Hooked successfully into Essentials
+[01-25 03:34:41]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-25 03:34:41]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-25 03:34:48]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[01-25 03:35:44]: [INFO] SQLite Setup finished
+[01-25 03:35:44]: [INFO] Hooked into LuckPerms!
+[01-25 03:35:45]: [INFO] Hooked successfully into Essentials
+[01-25 03:35:45]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-25 03:35:45]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-25 03:45:57]: [INFO] SQLite Setup finished
+[01-25 03:45:57]: [INFO] Hooked into LuckPerms!
+[01-25 03:45:57]: [INFO] Hooked successfully into Essentials
+[01-25 03:45:57]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[01-25 03:45:57]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[01-25 06:23:17]: [INFO] Rcon registered soupph
+[01-25 11:12:14]: [FINE] The user aooowishes has 2 accounts:
+[01-25 11:12:14]: [FINE] §7§aaooowishes§7, g_lazy99.
+[01-25 11:12:14]: [FINE] aooowishes logged in 94.77.144.0
+[01-30 07:03:58]: [INFO] soupph was unregistered by Rcon
+[01-30 07:05:45]: [INFO] Rcon registered souffle_chan
+[01-30 07:07:43]: [FINE] souffle_chan logged in 37.113.214.246
+[01-30 07:28:03]: [FINE] g_lazy99 used the wrong password
+[01-30 07:28:10]: [FINE] The user g_lazy99 has 2 accounts:
+[01-30 07:28:10]: [FINE] §7aooowishes, §ag_lazy99§7.
+[01-30 07:28:10]: [FINE] g_lazy99 logged in 94.77.144.0
+[01-30 07:39:13]: [FINE] souffle_chan logged in 37.113.214.246
+[01-30 07:39:22]: [FINE] The user g_lazy99 has 2 accounts:
+[01-30 07:39:22]: [FINE] §7aooowishes, §ag_lazy99§7.
+[01-30 07:39:22]: [FINE] g_lazy99 logged in 94.77.144.0
+[01-30 08:04:58]: [FINE] The user g_lazy99 has 2 accounts:
+[01-30 08:04:58]: [FINE] §7aooowishes, §ag_lazy99§7.
+[01-30 08:04:58]: [FINE] g_lazy99 logged in 94.77.144.0
+[01-31 07:09:24]: [FINE] souffle_chan logged in 37.113.214.246
+[01-31 12:03:14]: [FINE] The user aooowishes has 2 accounts:
+[01-31 12:03:14]: [FINE] §7§aaooowishes§7, g_lazy99.
+[01-31 12:03:14]: [FINE] aooowishes logged in 94.77.144.0
+[01-31 22:57:52]: [FINE] aooowishes logged in 104.28.230.246
+[02-01 16:38:28]: [FINE] The user g_lazy99 has 2 accounts:
+[02-01 16:38:28]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-01 16:38:28]: [FINE] g_lazy99 logged in 104.28.230.246
+[02-01 18:07:21]: [INFO] SQLite Setup finished
+[02-01 18:07:21]: [INFO] Hooked into LuckPerms!
+[02-01 18:07:21]: [INFO] Hooked successfully into Essentials
+[02-01 18:07:21]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-01 18:07:21]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-04 08:44:45]: [FINE] souffle_chan logged in 37.113.215.78
+[02-04 12:23:52]: [FINE] souffle_chan logged in 37.113.215.78
+[02-04 15:10:28]: [FINE] souffle_chan logged in 37.113.215.78
+[02-04 16:40:45]: [FINE] souffle_chan logged in 37.113.215.78
+[02-05 08:47:02]: [FINE] souffle_chan logged in 37.113.215.78
+[02-05 10:54:47]: [FINE] souffle_chan logged in 37.113.215.78
+[02-05 11:46:28]: [FINE] souffle_chan logged in 37.113.215.78
+[02-05 12:39:51]: [FINE] whiteee logged in 94.77.144.147
+[02-05 13:03:17]: [FINE] whiteee logged in 94.77.144.147
+[02-05 13:04:18]: [FINE] souffle_chan logged in 37.113.215.78
+[02-05 16:30:10]: [FINE] souffle_chan logged in 37.113.215.78
+[02-05 17:25:04]: [FINE] souffle_chan logged in 37.113.215.78
+[02-05 17:29:38]: [FINE] souffle_chan logged in 37.113.215.78
+[02-05 17:47:57]: [FINE] souffle_chan logged in 37.113.215.78
+[02-05 18:54:47]: [INFO] Rcon registered ShxtByRomeo
+[02-05 19:00:49]: [FINE] whiteee logged in 94.77.144.147
+[02-05 19:16:02]: [FINE] whiteee logged in 94.77.144.147
+[02-07 08:04:20]: [INFO] Rcon registered hhaty
+[02-08 16:19:04]: [FINE] souffle_chan logged in 37.113.215.78
+[02-08 16:35:51]: [FINE] hhaty logged in 87.117.56.223
+[02-08 18:30:31]: [FINE] souffle_chan logged in 37.113.215.78
+[02-08 22:54:29]: [FINE] The user aooowishes has 2 accounts:
+[02-08 22:54:29]: [FINE] §7§aaooowishes§7, whiteee.
+[02-08 22:54:29]: [FINE] aooowishes logged in 94.77.144.147
+[02-08 23:23:36]: [FINE] The user aooowishes has 2 accounts:
+[02-08 23:23:36]: [FINE] §7§aaooowishes§7, whiteee.
+[02-08 23:23:36]: [FINE] aooowishes logged in 94.77.144.147
+[02-09 01:14:16]: [FINE] hhaty logged in 87.117.56.223
+[02-09 18:06:26]: [FINE] The user aooowishes has 2 accounts:
+[02-09 18:06:26]: [FINE] §7§aaooowishes§7, whiteee.
+[02-09 18:06:26]: [FINE] aooowishes logged in 94.77.144.147
+[02-10 01:47:31]: [FINE] hhaty logged in 87.117.56.223
+[02-11 10:19:36]: [FINE] The user whiteee has 2 accounts:
+[02-11 10:19:36]: [FINE] §7aooowishes, §awhiteee§7.
+[02-11 10:19:36]: [FINE] whiteee logged in 94.77.144.147
+[02-11 11:26:43]: [FINE] The user whiteee has 2 accounts:
+[02-11 11:26:43]: [FINE] §7aooowishes, §awhiteee§7.
+[02-11 11:26:43]: [FINE] whiteee logged in 94.77.144.147
+[02-12 17:57:19]: [FINE] The user g_lazy99 has 3 accounts:
+[02-12 17:57:19]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-12 17:57:19]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-12 21:56:24]: [FINE] The user g_lazy99 has 3 accounts:
+[02-12 21:56:24]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-12 21:56:24]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-13 23:41:36]: [FINE] g_lazy99 logged in 89.105.203.34
+[02-14 17:44:48]: [FINE] The user g_lazy99 has 3 accounts:
+[02-14 17:44:48]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-14 17:44:48]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-14 17:45:17]: [FINE] The user whiteee has 3 accounts:
+[02-14 17:45:17]: [FINE] §7aooowishes, §ag_lazy99§7, §awhiteee§7.
+[02-14 17:45:17]: [FINE] whiteee logged in 94.77.144.147
+[02-14 17:46:36]: [FINE] The user aooowishes has 3 accounts:
+[02-14 17:46:36]: [FINE] §7§aaooowishes§7, g_lazy99, §awhiteee§7.
+[02-14 17:46:36]: [FINE] aooowishes logged in 94.77.144.147
+[02-14 17:48:48]: [FINE] The user whiteee has 3 accounts:
+[02-14 17:48:48]: [FINE] §7§aaooowishes§7, g_lazy99, §awhiteee§7.
+[02-14 17:48:48]: [FINE] whiteee logged in 94.77.144.147
+[02-14 17:49:54]: [FINE] The user whiteee has 3 accounts:
+[02-14 17:49:54]: [FINE] §7§aaooowishes§7, g_lazy99, §awhiteee§7.
+[02-14 17:49:54]: [FINE] whiteee logged in 94.77.144.147
+[02-15 12:07:59]: [FINE] The user aooowishes has 3 accounts:
+[02-15 12:07:59]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-15 12:07:59]: [FINE] aooowishes logged in 94.77.144.147
+[02-15 13:02:38]: [FINE] The user aooowishes has 3 accounts:
+[02-15 13:02:38]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-15 13:02:38]: [FINE] aooowishes logged in 94.77.144.147
+[02-15 13:07:18]: [FINE] The user g_lazy99 has 3 accounts:
+[02-15 13:07:18]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-15 13:07:18]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-15 15:43:32]: [FINE] whiteee used the wrong password
+[02-15 15:43:55]: [FINE] whiteee used the wrong password
+[02-15 15:44:56]: [FINE] The user whiteee has 3 accounts:
+[02-15 15:44:56]: [FINE] §7aooowishes, g_lazy99, §awhiteee§7.
+[02-15 15:44:56]: [FINE] whiteee logged in 94.77.144.147
+[02-15 15:52:20]: [FINE] The user whiteee has 3 accounts:
+[02-15 15:52:20]: [FINE] §7aooowishes, g_lazy99, §awhiteee§7.
+[02-15 15:52:20]: [FINE] whiteee logged in 94.77.144.147
+[02-15 16:11:35]: [FINE] The user g_lazy99 has 3 accounts:
+[02-15 16:11:35]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-15 16:11:35]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-15 16:46:14]: [FINE] The user g_lazy99 has 3 accounts:
+[02-15 16:46:14]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-15 16:46:14]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-15 19:38:46]: [FINE] souffle_chan logged in 37.113.214.117
+[02-15 19:49:29]: [FINE] souffle_chan logged in 37.113.214.117
+[02-15 19:57:03]: [FINE] The user aooowishes has 3 accounts:
+[02-15 19:57:03]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-15 19:57:03]: [FINE] aooowishes logged in 94.77.144.147
+[02-15 19:58:34]: [FINE] The user whiteee has 3 accounts:
+[02-15 19:58:34]: [FINE] §7§aaooowishes§7, g_lazy99, §awhiteee§7.
+[02-15 19:58:34]: [FINE] whiteee logged in 94.77.144.147
+[02-15 20:12:35]: [FINE] souffle_chan logged in 37.113.214.117
+[02-15 20:19:38]: [FINE] The user whiteee has 3 accounts:
+[02-15 20:19:38]: [FINE] §7§aaooowishes§7, g_lazy99, §awhiteee§7.
+[02-15 20:19:38]: [FINE] whiteee logged in 94.77.144.147
+[02-15 20:23:06]: [FINE] souffle_chan logged in 37.113.214.117
+[02-15 20:32:01]: [FINE] souffle_chan logged in 37.113.214.117
+[02-15 20:34:05]: [FINE] The user g_lazy99 has 3 accounts:
+[02-15 20:34:05]: [FINE] §7aooowishes, §ag_lazy99§7, §awhiteee§7.
+[02-15 20:34:05]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-15 21:45:42]: [FINE] The user whiteee has 3 accounts:
+[02-15 21:45:42]: [FINE] §7aooowishes, §ag_lazy99§7, §awhiteee§7.
+[02-15 21:45:42]: [FINE] whiteee logged in 94.77.144.147
+[02-15 21:59:22]: [FINE] The user whiteee has 3 accounts:
+[02-15 21:59:22]: [FINE] §7aooowishes, g_lazy99, §awhiteee§7.
+[02-15 21:59:22]: [FINE] whiteee logged in 94.77.144.147
+[02-15 22:01:20]: [FINE] The user g_lazy99 has 3 accounts:
+[02-15 22:01:20]: [FINE] §7aooowishes, §ag_lazy99§7, §awhiteee§7.
+[02-15 22:01:20]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-15 23:34:44]: [FINE] souffle_chan logged in 37.113.214.117
+[02-15 23:34:59]: [FINE] The user whiteee has 3 accounts:
+[02-15 23:34:59]: [FINE] §7aooowishes, g_lazy99, §awhiteee§7.
+[02-15 23:34:59]: [FINE] whiteee logged in 94.77.144.147
+[02-15 23:35:08]: [FINE] The user g_lazy99 has 3 accounts:
+[02-15 23:35:08]: [FINE] §7aooowishes, §ag_lazy99§7, §awhiteee§7.
+[02-15 23:35:08]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-15 23:46:22]: [FINE] The user whiteee has 3 accounts:
+[02-15 23:46:22]: [FINE] §7aooowishes, g_lazy99, §awhiteee§7.
+[02-15 23:46:22]: [FINE] whiteee logged in 94.77.144.147
+[02-15 23:46:22]: [FINE] souffle_chan logged in 37.113.214.117
+[02-15 23:46:27]: [FINE] The user g_lazy99 has 3 accounts:
+[02-15 23:46:27]: [FINE] §7aooowishes, §ag_lazy99§7, §awhiteee§7.
+[02-15 23:46:27]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-16 00:00:52]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 11:25:24]: [INFO] SQLite Setup finished
+[02-16 11:25:24]: [INFO] Hooked into LuckPerms!
+[02-16 11:25:24]: [INFO] Hooked successfully into Essentials
+[02-16 11:25:24]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 11:25:24]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 11:48:43]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 11:49:53]: [INFO] SQLite Setup finished
+[02-16 11:49:53]: [INFO] Hooked into LuckPerms!
+[02-16 11:49:54]: [INFO] Hooked successfully into Essentials
+[02-16 11:49:54]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 11:49:54]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 12:27:40]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 12:28:16]: [INFO] SQLite Setup finished
+[02-16 12:28:16]: [INFO] Not hooking into LuckPerms because it's disabled!
+[02-16 12:28:16]: [INFO] Not hooking into Vault because it's disabled!
+[02-16 12:28:16]: [INFO] No supported permissions system found! Permissions are disabled!
+[02-16 12:28:16]: [INFO] Hooked successfully into Essentials
+[02-16 12:28:16]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 12:28:17]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 12:30:04]: [INFO] SQLite Setup finished
+[02-16 12:30:04]: [INFO] Hooked into LuckPerms!
+[02-16 12:30:05]: [INFO] Hooked successfully into Essentials
+[02-16 12:30:05]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 12:30:05]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 12:35:17]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 12:35:53]: [INFO] SQLite Setup finished
+[02-16 12:35:53]: [INFO] Hooked into LuckPerms!
+[02-16 12:35:54]: [INFO] Hooked successfully into Essentials
+[02-16 12:35:54]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 12:35:54]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 12:36:12]: [FINE] The user aooowishes has 3 accounts:
+[02-16 12:36:12]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-16 12:36:12]: [FINE] aooowishes logged in 94.77.144.147
+[02-16 12:40:16]: [FINE] The user aooowishes has 3 accounts:
+[02-16 12:40:16]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-16 12:40:16]: [FINE] aooowishes logged in 94.77.144.147
+[02-16 12:45:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 12:45:38]: [INFO] SQLite Setup finished
+[02-16 12:45:38]: [INFO] Hooked into LuckPerms!
+[02-16 12:45:38]: [INFO] Hooked successfully into Essentials
+[02-16 12:45:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 12:45:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 12:46:30]: [FINE] The user aooowishes has 3 accounts:
+[02-16 12:46:30]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-16 12:46:30]: [FINE] aooowishes logged in 94.77.144.147
+[02-16 12:46:38]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 12:47:15]: [INFO] SQLite Setup finished
+[02-16 12:47:15]: [INFO] Hooked into LuckPerms!
+[02-16 12:47:15]: [INFO] Hooked successfully into Essentials
+[02-16 12:47:15]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 12:47:16]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 12:49:05]: [FINE] The user aooowishes has 3 accounts:
+[02-16 12:49:05]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-16 12:49:05]: [FINE] aooowishes logged in 94.77.144.147
+[02-16 12:53:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 12:54:37]: [INFO] SQLite Setup finished
+[02-16 12:54:37]: [INFO] Hooked into LuckPerms!
+[02-16 12:54:37]: [INFO] Hooked successfully into Essentials
+[02-16 12:54:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 12:54:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 12:54:45]: [FINE] The user aooowishes has 3 accounts:
+[02-16 12:54:45]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-16 12:54:45]: [FINE] aooowishes logged in 94.77.144.147
+[02-16 12:54:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 12:55:37]: [INFO] SQLite Setup finished
+[02-16 12:55:37]: [INFO] Hooked into LuckPerms!
+[02-16 12:55:37]: [INFO] Hooked successfully into Essentials
+[02-16 12:55:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 12:55:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 13:36:06]: [FINE] The user aooowishes has 3 accounts:
+[02-16 13:36:06]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-16 13:36:06]: [FINE] aooowishes logged in 94.77.144.147
+[02-16 13:36:11]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 13:36:49]: [INFO] SQLite Setup finished
+[02-16 13:36:49]: [INFO] Hooked into LuckPerms!
+[02-16 13:36:49]: [INFO] Hooked successfully into Essentials
+[02-16 13:36:49]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 13:36:50]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 13:39:13]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 13:40:33]: [INFO] SQLite Setup finished
+[02-16 13:40:33]: [INFO] Hooked into LuckPerms!
+[02-16 13:40:33]: [INFO] Hooked successfully into Essentials
+[02-16 13:40:33]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 13:40:33]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 14:16:56]: [FINE] souffle_chan logged in 37.113.214.117
+[02-16 14:27:21]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-16 14:28:24]: [INFO] SQLite Setup finished
+[02-16 14:28:24]: [INFO] Hooked into LuckPerms!
+[02-16 14:28:24]: [INFO] Hooked successfully into Essentials
+[02-16 14:28:24]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-16 14:28:24]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-16 14:30:31]: [FINE] souffle_chan logged in 37.113.214.117
+[02-16 14:35:54]: [FINE] The user aooowishes has 3 accounts:
+[02-16 14:35:54]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-16 14:35:54]: [FINE] aooowishes logged in 94.77.144.147
+[02-16 17:11:28]: [FINE] souffle_chan logged in 37.113.214.117
+[02-16 17:55:46]: [FINE] The user aooowishes has 3 accounts:
+[02-16 17:55:46]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-16 17:55:46]: [FINE] aooowishes logged in 94.77.144.147
+[02-16 18:12:38]: [FINE] The user aooowishes has 3 accounts:
+[02-16 18:12:38]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-16 18:12:38]: [FINE] aooowishes logged in 94.77.144.147
+[02-16 18:18:51]: [FINE] The user g_lazy99 has 3 accounts:
+[02-16 18:18:51]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-16 18:18:51]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-16 21:51:46]: [FINE] The user g_lazy99 has 3 accounts:
+[02-16 21:51:46]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-16 21:51:46]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-16 22:21:53]: [FINE] souffle_chan logged in 37.113.214.117
+[02-16 22:49:15]: [FINE] souffle_chan logged in 37.113.214.117
+[02-17 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-17 00:00:38]: [INFO] SQLite Setup finished
+[02-17 00:00:38]: [INFO] Hooked into LuckPerms!
+[02-17 00:00:38]: [INFO] Hooked successfully into Essentials
+[02-17 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-17 00:00:39]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-17 00:01:11]: [FINE] The user g_lazy99 has 3 accounts:
+[02-17 00:01:11]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-17 00:01:11]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-17 00:55:35]: [FINE] The user g_lazy99 has 3 accounts:
+[02-17 00:55:35]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-17 00:55:35]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-17 00:58:00]: [FINE] The user g_lazy99 has 3 accounts:
+[02-17 00:58:00]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-17 00:58:00]: [FINE] g_lazy99 logged in 94.77.144.147
+[02-17 01:21:43]: [FINE] souffle_chan logged in 37.113.214.117
+[02-17 13:06:00]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 13:19:38]: [FINE] The user aooowishes has 2 accounts:
+[02-17 13:19:38]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[02-17 13:19:38]: [FINE] aooowishes logged in 94.77.147.139
+[02-17 19:24:34]: [FINE] The user g_lazy99 has 2 accounts:
+[02-17 19:24:34]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-17 19:24:34]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 20:52:50]: [FINE] The user g_lazy99 has 2 accounts:
+[02-17 20:52:50]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-17 20:52:50]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 21:01:00]: [FINE] The user aooowishes has 2 accounts:
+[02-17 21:01:00]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[02-17 21:01:00]: [FINE] aooowishes logged in 94.77.147.139
+[02-17 21:06:45]: [FINE] The user g_lazy99 has 2 accounts:
+[02-17 21:06:45]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-17 21:06:45]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 22:17:39]: [FINE] The user aooowishes has 2 accounts:
+[02-17 22:17:39]: [FINE] §7§aaooowishes§7, g_lazy99.
+[02-17 22:17:39]: [FINE] aooowishes logged in 94.77.147.139
+[02-17 22:18:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-17 22:19:37]: [INFO] SQLite Setup finished
+[02-17 22:19:37]: [INFO] Hooked into LuckPerms!
+[02-17 22:19:37]: [INFO] Hooked successfully into Essentials
+[02-17 22:19:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-17 22:19:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-17 22:19:50]: [FINE] The user aooowishes has 2 accounts:
+[02-17 22:19:50]: [FINE] §7§aaooowishes§7, g_lazy99.
+[02-17 22:19:50]: [FINE] aooowishes logged in 94.77.147.139
+[02-17 22:20:32]: [FINE] The user g_lazy99 has 2 accounts:
+[02-17 22:20:32]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-17 22:20:32]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 22:33:36]: [FINE] The user g_lazy99 has 2 accounts:
+[02-17 22:33:36]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-17 22:33:36]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 22:35:13]: [FINE] The user g_lazy99 has 2 accounts:
+[02-17 22:35:13]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-17 22:35:13]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 22:40:34]: [FINE] The user g_lazy99 has 2 accounts:
+[02-17 22:40:34]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-17 22:40:34]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 22:47:31]: [FINE] The user g_lazy99 has 2 accounts:
+[02-17 22:47:31]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-17 22:47:31]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 22:49:27]: [FINE] The user aooowishes has 2 accounts:
+[02-17 22:49:27]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[02-17 22:49:27]: [FINE] aooowishes logged in 94.77.147.139
+[02-17 23:05:22]: [FINE] The user aooowishes has 2 accounts:
+[02-17 23:05:22]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[02-17 23:05:22]: [FINE] aooowishes logged in 94.77.147.139
+[02-17 23:07:48]: [FINE] The user g_lazy99 has 2 accounts:
+[02-17 23:07:48]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[02-17 23:07:48]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-17 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-18 00:00:36]: [INFO] SQLite Setup finished
+[02-18 00:00:36]: [INFO] Hooked into LuckPerms!
+[02-18 00:00:36]: [INFO] Hooked successfully into Essentials
+[02-18 00:00:36]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-18 00:00:36]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-18 01:29:06]: [FINE] The user aooowishes has 2 accounts:
+[02-18 01:29:06]: [FINE] §7§aaooowishes§7, g_lazy99.
+[02-18 01:29:06]: [FINE] aooowishes logged in 94.77.147.139
+[02-18 01:31:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-18 01:32:37]: [INFO] SQLite Setup finished
+[02-18 01:32:37]: [INFO] Hooked into LuckPerms!
+[02-18 01:32:38]: [INFO] Hooked successfully into Essentials
+[02-18 01:32:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-18 01:32:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-18 01:32:51]: [FINE] The user aooowishes has 2 accounts:
+[02-18 01:32:51]: [FINE] §7§aaooowishes§7, g_lazy99.
+[02-18 01:32:51]: [FINE] aooowishes logged in 94.77.147.139
+[02-18 10:08:09]: [FINE] The user g_lazy99 has 2 accounts:
+[02-18 10:08:09]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-18 10:08:09]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-18 10:24:42]: [FINE] The user aooowishes has 2 accounts:
+[02-18 10:24:42]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[02-18 10:24:42]: [FINE] aooowishes logged in 94.77.147.139
+[02-18 11:18:03]: [FINE] The user g_lazy99 has 2 accounts:
+[02-18 11:18:03]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-18 11:18:03]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-18 11:20:19]: [FINE] The user aooowishes has 2 accounts:
+[02-18 11:20:19]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[02-18 11:20:19]: [FINE] aooowishes logged in 94.77.147.139
+[02-18 11:20:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-18 11:21:37]: [INFO] SQLite Setup finished
+[02-18 11:21:37]: [INFO] Hooked into LuckPerms!
+[02-18 11:21:37]: [INFO] Hooked successfully into Essentials
+[02-18 11:21:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-18 11:21:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-18 11:22:12]: [FINE] The user g_lazy99 has 2 accounts:
+[02-18 11:22:12]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-18 11:22:12]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-18 15:08:55]: [FINE] The user g_lazy99 has 2 accounts:
+[02-18 15:08:55]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-18 15:08:55]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-18 15:26:24]: [FINE] souffle_chan logged in 37.113.214.117
+[02-18 16:17:56]: [FINE] souffle_chan logged in 37.113.214.117
+[02-18 18:19:42]: [FINE] souffle_chan logged in 37.113.214.117
+[02-18 19:09:13]: [FINE] souffle_chan logged in 37.113.214.117
+[02-18 19:37:38]: [FINE] The user g_lazy99 has 2 accounts:
+[02-18 19:37:38]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-18 19:37:38]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-18 20:14:56]: [FINE] souffle_chan logged in 37.113.214.117
+[02-18 20:39:32]: [FINE] The user g_lazy99 has 2 accounts:
+[02-18 20:39:32]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-18 20:39:32]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-18 22:15:49]: [FINE] The user aooowishes has 2 accounts:
+[02-18 22:15:49]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[02-18 22:15:49]: [FINE] aooowishes logged in 94.77.147.139
+[02-18 22:42:33]: [FINE] The user aooowishes has 2 accounts:
+[02-18 22:42:33]: [FINE] §7§aaooowishes§7, g_lazy99.
+[02-18 22:42:33]: [FINE] aooowishes logged in 94.77.147.139
+[02-18 22:44:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-18 22:50:48]: [INFO] SQLite Setup finished
+[02-18 22:50:48]: [INFO] Hooked into LuckPerms!
+[02-18 22:50:48]: [INFO] Hooked successfully into Essentials
+[02-18 22:50:48]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-18 22:50:49]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-18 22:51:08]: [FINE] The user aooowishes has 2 accounts:
+[02-18 22:51:08]: [FINE] §7§aaooowishes§7, g_lazy99.
+[02-18 22:51:08]: [FINE] aooowishes logged in 94.77.147.139
+[02-18 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-19 00:00:36]: [INFO] SQLite Setup finished
+[02-19 00:00:37]: [INFO] Hooked into LuckPerms!
+[02-19 00:00:37]: [INFO] Hooked successfully into Essentials
+[02-19 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-19 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-19 00:03:59]: [FINE] souffle_chan logged in 37.113.214.117
+[02-19 11:12:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-19 11:13:37]: [INFO] SQLite Setup finished
+[02-19 11:13:37]: [INFO] Hooked into LuckPerms!
+[02-19 11:13:37]: [INFO] Hooked successfully into Essentials
+[02-19 11:13:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-19 11:13:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-19 11:14:22]: [FINE] The user g_lazy99 has 2 accounts:
+[02-19 11:14:22]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-19 11:14:22]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-19 11:37:27]: [FINE] The user g_lazy99 has 2 accounts:
+[02-19 11:37:27]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-19 11:37:27]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-19 11:37:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-19 11:38:37]: [INFO] SQLite Setup finished
+[02-19 11:38:37]: [INFO] Hooked into LuckPerms!
+[02-19 11:38:37]: [INFO] Hooked successfully into Essentials
+[02-19 11:38:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-19 11:38:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-19 11:39:38]: [FINE] The user g_lazy99 has 2 accounts:
+[02-19 11:39:38]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-19 11:39:38]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-19 11:43:03]: [FINE] The user aooowishes has 2 accounts:
+[02-19 11:43:03]: [FINE] §7§aaooowishes§7, g_lazy99.
+[02-19 11:43:03]: [FINE] aooowishes logged in 94.77.147.139
+[02-19 11:45:35]: [FINE] The user g_lazy99 has 2 accounts:
+[02-19 11:45:35]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-19 11:45:35]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-19 11:50:15]: [FINE] The user g_lazy99 has 2 accounts:
+[02-19 11:50:15]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-19 11:50:15]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-19 14:19:47]: [FINE] souffle_chan logged in 37.113.214.117
+[02-19 19:36:20]: [FINE] The user g_lazy99 has 2 accounts:
+[02-19 19:36:20]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-19 19:36:20]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-19 20:03:45]: [FINE] The user g_lazy99 has 2 accounts:
+[02-19 20:03:45]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-19 20:03:45]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-19 21:10:00]: [FINE] The user g_lazy99 has 2 accounts:
+[02-19 21:10:00]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-19 21:10:00]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-19 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-20 00:00:36]: [INFO] SQLite Setup finished
+[02-20 00:00:36]: [INFO] Hooked into LuckPerms!
+[02-20 00:00:36]: [INFO] Hooked successfully into Essentials
+[02-20 00:00:36]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-20 00:00:36]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-20 00:01:33]: [FINE] The user g_lazy99 has 2 accounts:
+[02-20 00:01:33]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-20 00:01:33]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-20 13:57:08]: [FINE] The user g_lazy99 has 2 accounts:
+[02-20 13:57:08]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-20 13:57:08]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-20 15:52:25]: [FINE] The user g_lazy99 has 2 accounts:
+[02-20 15:52:25]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-20 15:52:25]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-20 15:54:48]: [FINE] The user g_lazy99 has 2 accounts:
+[02-20 15:54:48]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-20 15:54:48]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-20 17:50:09]: [FINE] The user g_lazy99 has 2 accounts:
+[02-20 17:50:09]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-20 17:50:09]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-20 18:33:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-20 18:34:37]: [INFO] SQLite Setup finished
+[02-20 18:34:37]: [INFO] Hooked into LuckPerms!
+[02-20 18:34:37]: [INFO] Hooked successfully into Essentials
+[02-20 18:34:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-20 18:34:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-20 18:36:10]: [FINE] The user g_lazy99 has 2 accounts:
+[02-20 18:36:10]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-20 18:36:10]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-20 22:43:10]: [FINE] The user g_lazy99 has 2 accounts:
+[02-20 22:43:10]: [FINE] §7aooowishes, §ag_lazy99§7.
+[02-20 22:43:10]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-20 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-21 00:00:37]: [INFO] SQLite Setup finished
+[02-21 00:00:37]: [INFO] Hooked into LuckPerms!
+[02-21 00:00:37]: [INFO] Hooked successfully into Essentials
+[02-21 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-21 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-21 12:24:01]: [FINE] whiteee used the wrong password
+[02-21 12:24:42]: [FINE] The user whiteee has 3 accounts:
+[02-21 12:24:42]: [FINE] §7aooowishes, g_lazy99, §awhiteee§7.
+[02-21 12:24:42]: [FINE] whiteee logged in 94.77.147.139
+[02-21 12:30:47]: [FINE] The user whiteee has 3 accounts:
+[02-21 12:30:47]: [FINE] §7aooowishes, g_lazy99, §awhiteee§7.
+[02-21 12:30:47]: [FINE] whiteee logged in 94.77.147.139
+[02-21 12:48:40]: [FINE] The user whiteee has 3 accounts:
+[02-21 12:48:40]: [FINE] §7aooowishes, g_lazy99, §awhiteee§7.
+[02-21 12:48:40]: [FINE] whiteee logged in 94.77.147.139
+[02-21 12:52:05]: [FINE] The user whiteee has 3 accounts:
+[02-21 12:52:05]: [FINE] §7aooowishes, g_lazy99, §awhiteee§7.
+[02-21 12:52:05]: [FINE] whiteee logged in 94.77.147.139
+[02-22 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 00:00:40]: [INFO] SQLite Setup finished
+[02-22 00:00:41]: [INFO] Hooked into LuckPerms!
+[02-22 00:00:41]: [INFO] Hooked successfully into Essentials
+[02-22 00:00:41]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 00:00:41]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 00:24:33]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 00:24:33]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 00:24:33]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 03:51:42]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 03:52:50]: [INFO] SQLite Setup finished
+[02-22 03:52:50]: [INFO] Hooked into LuckPerms!
+[02-22 03:52:50]: [INFO] Hooked successfully into Essentials
+[02-22 03:52:50]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 03:52:50]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 13:01:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 13:03:07]: [INFO] SQLite Setup finished
+[02-22 13:03:08]: [INFO] Hooked into LuckPerms!
+[02-22 13:03:08]: [INFO] Hooked successfully into Essentials
+[02-22 13:03:08]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 13:03:08]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 14:09:28]: [FINE] The user aooowishes has 3 accounts:
+[02-22 14:09:28]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-22 14:09:28]: [FINE] aooowishes logged in 94.77.147.139
+[02-22 14:11:12]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 14:11:12]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 14:11:12]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 14:32:33]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 14:32:33]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 14:32:33]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 14:33:18]: [FINE] The user aooowishes has 3 accounts:
+[02-22 14:33:18]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[02-22 14:33:18]: [FINE] aooowishes logged in 94.77.147.139
+[02-22 14:50:23]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 14:50:23]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 14:50:23]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 16:37:34]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 16:37:34]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 16:37:34]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 16:50:06]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 16:50:06]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 16:50:06]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 17:15:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 17:16:36]: [INFO] SQLite Setup finished
+[02-22 17:16:36]: [INFO] Hooked into LuckPerms!
+[02-22 17:16:36]: [INFO] Hooked successfully into Essentials
+[02-22 17:16:36]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 17:16:36]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 18:07:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 18:07:37]: [INFO] SQLite Setup finished
+[02-22 18:07:37]: [INFO] Hooked into LuckPerms!
+[02-22 18:07:37]: [INFO] Hooked successfully into Essentials
+[02-22 18:07:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 18:07:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 18:11:07]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 18:11:35]: [INFO] SQLite Setup finished
+[02-22 18:11:35]: [INFO] Hooked into LuckPerms!
+[02-22 18:11:35]: [INFO] Hooked successfully into Essentials
+[02-22 18:11:35]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 18:11:35]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 18:15:23]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 18:15:49]: [INFO] SQLite Setup finished
+[02-22 18:15:49]: [INFO] Hooked into LuckPerms!
+[02-22 18:15:49]: [INFO] Hooked successfully into Essentials
+[02-22 18:15:49]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 18:15:49]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 18:19:21]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 18:19:48]: [INFO] SQLite Setup finished
+[02-22 18:19:48]: [INFO] Hooked into LuckPerms!
+[02-22 18:19:48]: [INFO] Hooked successfully into Essentials
+[02-22 18:19:48]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 18:19:49]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 18:24:45]: [FINE] g_lazy99 logged in 192.168.0.6
+[02-22 18:52:30]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 18:53:41]: [INFO] SQLite Setup finished
+[02-22 18:53:41]: [INFO] Hooked into LuckPerms!
+[02-22 18:53:41]: [INFO] Hooked successfully into Essentials
+[02-22 18:53:41]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 18:53:41]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 19:09:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 19:10:36]: [INFO] SQLite Setup finished
+[02-22 19:10:36]: [INFO] Hooked into LuckPerms!
+[02-22 19:10:36]: [INFO] Hooked successfully into Essentials
+[02-22 19:10:36]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 19:10:36]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 19:11:00]: [FINE] g_lazy99 logged in 93.115.26.229
+[02-22 19:11:07]: [FINE] g_lazy99 logged in 93.115.26.229
+[02-22 20:19:48]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 20:19:48]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 20:19:48]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 20:44:37]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 20:44:37]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 20:44:37]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 20:51:13]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 20:51:13]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 20:51:13]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 20:51:50]: [FINE] The user aooowishes has 3 accounts:
+[02-22 20:51:50]: [FINE] §7§aaooowishes§7, §ag_lazy99§7, whiteee.
+[02-22 20:51:50]: [FINE] aooowishes logged in 94.77.147.139
+[02-22 21:35:58]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-22 21:37:13]: [INFO] SQLite Setup finished
+[02-22 21:37:13]: [INFO] Hooked into LuckPerms!
+[02-22 21:37:14]: [INFO] Hooked successfully into Essentials
+[02-22 21:37:14]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-22 21:37:14]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-22 21:59:13]: [FINE] The user g_lazy99 has 3 accounts:
+[02-22 21:59:13]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-22 21:59:13]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-22 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-23 00:00:37]: [INFO] SQLite Setup finished
+[02-23 00:00:37]: [INFO] Hooked into LuckPerms!
+[02-23 00:00:37]: [INFO] Hooked successfully into Essentials
+[02-23 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-23 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-23 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-24 00:00:37]: [INFO] SQLite Setup finished
+[02-24 00:00:37]: [INFO] Hooked into LuckPerms!
+[02-24 00:00:37]: [INFO] Hooked successfully into Essentials
+[02-24 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-24 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-24 20:21:43]: [FINE] souffle_chan logged in 37.113.214.117
+[02-24 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-25 00:00:38]: [INFO] SQLite Setup finished
+[02-25 00:00:38]: [INFO] Hooked into LuckPerms!
+[02-25 00:00:38]: [INFO] Hooked successfully into Essentials
+[02-25 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-25 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-26 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-26 00:00:37]: [INFO] SQLite Setup finished
+[02-26 00:00:37]: [INFO] Hooked into LuckPerms!
+[02-26 00:00:38]: [INFO] Hooked successfully into Essentials
+[02-26 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-26 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-26 21:49:54]: [FINE] The user g_lazy99 has 3 accounts:
+[02-26 21:49:54]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[02-26 21:49:54]: [FINE] g_lazy99 logged in 94.77.147.139
+[02-26 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-27 00:00:36]: [INFO] SQLite Setup finished
+[02-27 00:00:37]: [INFO] Hooked into LuckPerms!
+[02-27 00:00:37]: [INFO] Hooked successfully into Essentials
+[02-27 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-27 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[02-28 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[02-28 00:00:38]: [INFO] SQLite Setup finished
+[02-28 00:00:38]: [INFO] Hooked into LuckPerms!
+[02-28 00:00:38]: [INFO] Hooked successfully into Essentials
+[02-28 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[02-28 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-01 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-01 00:00:37]: [INFO] SQLite Setup finished
+[03-01 00:00:38]: [INFO] Hooked into LuckPerms!
+[03-01 00:00:38]: [INFO] Hooked successfully into Essentials
+[03-01 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-01 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-01 22:44:06]: [FINE] g_lazy99 logged in 107.150.32.154
+[03-01 23:30:10]: [FINE] The user g_lazy99 has 3 accounts:
+[03-01 23:30:10]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[03-01 23:30:10]: [FINE] g_lazy99 logged in 94.77.147.139
+[03-01 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-02 00:00:39]: [INFO] SQLite Setup finished
+[03-02 00:00:39]: [INFO] Hooked into LuckPerms!
+[03-02 00:00:39]: [INFO] Hooked successfully into Essentials
+[03-02 00:00:39]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-02 00:00:39]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-02 00:17:03]: [FINE] The user g_lazy99 has 3 accounts:
+[03-02 00:17:03]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[03-02 00:17:03]: [FINE] g_lazy99 logged in 94.77.147.139
+[03-02 01:43:20]: [FINE] The user g_lazy99 has 3 accounts:
+[03-02 01:43:20]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[03-02 01:43:20]: [FINE] g_lazy99 logged in 94.77.147.139
+[03-02 16:23:20]: [FINE] The user g_lazy99 has 3 accounts:
+[03-02 16:23:20]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[03-02 16:23:20]: [FINE] g_lazy99 logged in 94.77.147.139
+[03-02 19:02:33]: [FINE] The user g_lazy99 has 3 accounts:
+[03-02 19:02:33]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[03-02 19:02:33]: [FINE] g_lazy99 logged in 94.77.147.139
+[03-02 19:11:58]: [FINE] The user g_lazy99 has 3 accounts:
+[03-02 19:11:58]: [FINE] §7aooowishes, §ag_lazy99§7, whiteee.
+[03-02 19:11:58]: [FINE] g_lazy99 logged in 94.77.147.139
+[03-02 19:33:01]: [FINE] The user aooowishes has 3 accounts:
+[03-02 19:33:01]: [FINE] §7§aaooowishes§7, g_lazy99, whiteee.
+[03-02 19:33:01]: [FINE] aooowishes logged in 94.77.147.139
+[03-03 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-03 00:00:41]: [INFO] SQLite Setup finished
+[03-03 00:00:41]: [INFO] Hooked into LuckPerms!
+[03-03 00:00:41]: [INFO] Hooked successfully into Essentials
+[03-03 00:00:41]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-03 00:00:41]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-03 18:59:28]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-03 19:30:44]: [FINE] The user aooowishes has 2 accounts:
+[03-03 19:30:44]: [FINE] §7§aaooowishes§7, g_lazy99.
+[03-03 19:30:44]: [FINE] aooowishes logged in 94.77.146.150
+[03-03 19:36:58]: [FINE] The user g_lazy99 has 2 accounts:
+[03-03 19:36:58]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-03 19:36:58]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-03 20:09:50]: [FINE] The user g_lazy99 has 2 accounts:
+[03-03 20:09:50]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-03 20:09:50]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-04 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-04 00:00:38]: [INFO] SQLite Setup finished
+[03-04 00:00:38]: [INFO] Hooked into LuckPerms!
+[03-04 00:00:38]: [INFO] Hooked successfully into Essentials
+[03-04 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-04 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-04 20:34:50]: [FINE] The user g_lazy99 has 2 accounts:
+[03-04 20:34:50]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-04 20:34:50]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-04 21:06:37]: [FINE] The user g_lazy99 has 2 accounts:
+[03-04 21:06:37]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-04 21:06:37]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-04 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-05 00:00:39]: [INFO] SQLite Setup finished
+[03-05 00:00:39]: [INFO] Hooked into LuckPerms!
+[03-05 00:00:39]: [INFO] Hooked successfully into Essentials
+[03-05 00:00:39]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-05 00:00:39]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-05 22:11:52]: [FINE] The user g_lazy99 has 2 accounts:
+[03-05 22:11:52]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-05 22:11:52]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-05 23:20:36]: [FINE] The user g_lazy99 has 2 accounts:
+[03-05 23:20:36]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-05 23:20:36]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-05 23:43:53]: [FINE] The user g_lazy99 has 2 accounts:
+[03-05 23:43:53]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-05 23:43:53]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-05 23:53:52]: [FINE] The user aooowishes has 2 accounts:
+[03-05 23:53:52]: [FINE] §7§aaooowishes§7, g_lazy99.
+[03-05 23:53:52]: [FINE] aooowishes logged in 94.77.146.150
+[03-05 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-06 00:00:39]: [INFO] SQLite Setup finished
+[03-06 00:00:39]: [INFO] Hooked into LuckPerms!
+[03-06 00:00:39]: [INFO] Hooked successfully into Essentials
+[03-06 00:00:39]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-06 00:00:39]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-06 11:44:50]: [FINE] The user g_lazy99 has 2 accounts:
+[03-06 11:44:50]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-06 11:44:50]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-06 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-07 00:00:37]: [INFO] SQLite Setup finished
+[03-07 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-07 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-07 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-07 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-07 01:51:44]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 01:51:44]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 01:51:44]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-07 01:59:41]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 01:59:41]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 01:59:41]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-07 02:39:43]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 02:39:43]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 02:39:43]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-07 11:56:47]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 11:56:47]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 11:56:47]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-07 12:17:35]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 12:17:35]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 12:17:35]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-07 13:02:29]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 13:02:29]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 13:02:29]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-07 16:33:11]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 16:33:11]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 16:33:11]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-07 19:06:59]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 19:06:59]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 19:06:59]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-07 21:29:38]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 21:29:38]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 21:29:38]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-07 22:07:36]: [FINE] The user g_lazy99 has 2 accounts:
+[03-07 22:07:36]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-07 22:07:36]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-08 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-08 00:00:38]: [INFO] SQLite Setup finished
+[03-08 00:00:38]: [INFO] Hooked into LuckPerms!
+[03-08 00:00:38]: [INFO] Hooked successfully into Essentials
+[03-08 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-08 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-08 00:27:50]: [FINE] The user g_lazy99 has 2 accounts:
+[03-08 00:27:50]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-08 00:27:50]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-08 11:07:22]: [FINE] The user g_lazy99 has 2 accounts:
+[03-08 11:07:22]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-08 11:07:22]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-08 11:20:43]: [FINE] The user g_lazy99 has 2 accounts:
+[03-08 11:20:43]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-08 11:20:43]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-08 11:58:06]: [FINE] The user aooowishes has 2 accounts:
+[03-08 11:58:06]: [FINE] §7§aaooowishes§7, g_lazy99.
+[03-08 11:58:06]: [FINE] aooowishes logged in 94.77.146.150
+[03-08 12:01:14]: [FINE] The user g_lazy99 has 2 accounts:
+[03-08 12:01:14]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-08 12:01:14]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-08 12:12:24]: [FINE] The user g_lazy99 has 2 accounts:
+[03-08 12:12:24]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-08 12:12:24]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-08 12:15:46]: [FINE] The user g_lazy99 has 2 accounts:
+[03-08 12:15:46]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-08 12:15:46]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-08 12:21:23]: [FINE] The user aooowishes has 2 accounts:
+[03-08 12:21:23]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[03-08 12:21:23]: [FINE] aooowishes logged in 94.77.146.150
+[03-08 15:30:19]: [FINE] g_lazy99 used the wrong password
+[03-08 15:30:46]: [FINE] The user aooowishes has 2 accounts:
+[03-08 15:30:46]: [FINE] §7§aaooowishes§7, g_lazy99.
+[03-08 15:30:46]: [FINE] aooowishes logged in 94.77.146.150
+[03-08 15:35:31]: [FINE] aooowishes logged in 93.115.29.85
+[03-08 15:52:47]: [FINE] g_lazy99 logged in 188.214.129.126
+[03-08 16:08:23]: [FINE] g_lazy99 logged in 93.115.27.85
+[03-08 18:09:34]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-08 18:12:15]: [FINE] The user aooowishes has 2 accounts:
+[03-08 18:12:15]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[03-08 18:12:15]: [FINE] aooowishes logged in 94.77.146.150
+[03-08 18:23:45]: [FINE] The user g_lazy99 has 2 accounts:
+[03-08 18:23:45]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-08 18:23:45]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-08 18:42:53]: [FINE] The user aooowishes has 2 accounts:
+[03-08 18:42:53]: [FINE] §7§aaooowishes§7, g_lazy99.
+[03-08 18:42:53]: [FINE] aooowishes logged in 94.77.146.150
+[03-08 21:19:58]: [FINE] The user g_lazy99 has 2 accounts:
+[03-08 21:19:58]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-08 21:19:58]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-09 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-09 00:00:37]: [INFO] SQLite Setup finished
+[03-09 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-09 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-09 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-09 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-09 07:21:57]: [FINE] The user g_lazy99 has 2 accounts:
+[03-09 07:21:57]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-09 07:21:57]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-09 15:17:59]: [FINE] The user g_lazy99 has 2 accounts:
+[03-09 15:17:59]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-09 15:17:59]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-09 16:31:15]: [FINE] The user aooowishes has 2 accounts:
+[03-09 16:31:15]: [FINE] §7§aaooowishes§7, g_lazy99.
+[03-09 16:31:15]: [FINE] aooowishes logged in 94.77.146.150
+[03-09 16:36:24]: [FINE] The user g_lazy99 has 2 accounts:
+[03-09 16:36:24]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-09 16:36:24]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-09 18:16:50]: [FINE] The user aooowishes has 2 accounts:
+[03-09 18:16:50]: [FINE] §7§aaooowishes§7, g_lazy99.
+[03-09 18:16:50]: [FINE] aooowishes logged in 94.77.146.150
+[03-09 18:20:42]: [FINE] The user g_lazy99 has 2 accounts:
+[03-09 18:20:42]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-09 18:20:42]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-09 18:27:31]: [FINE] The user aooowishes has 2 accounts:
+[03-09 18:27:31]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[03-09 18:27:31]: [FINE] aooowishes logged in 94.77.146.150
+[03-09 18:36:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-09 18:37:37]: [INFO] SQLite Setup finished
+[03-09 18:37:37]: [INFO] Hooked into LuckPerms!
+[03-09 18:37:37]: [INFO] Hooked successfully into Essentials
+[03-09 18:37:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-09 18:37:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-09 18:37:47]: [FINE] g_lazy99 logged in 89.105.208.229
+[03-09 18:41:09]: [FINE] The user aooowishes has 2 accounts:
+[03-09 18:41:09]: [FINE] §7§aaooowishes§7, g_lazy99.
+[03-09 18:41:09]: [FINE] aooowishes logged in 89.105.208.229
+[03-09 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-10 00:00:37]: [INFO] SQLite Setup finished
+[03-10 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-10 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-10 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-10 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-10 05:06:06]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-10 09:56:34]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-10 13:12:45]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-10 13:14:17]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-10 13:15:15]: [FINE] The user aooowishes has 2 accounts:
+[03-10 13:15:15]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[03-10 13:15:15]: [FINE] aooowishes logged in 94.77.146.150
+[03-10 18:29:58]: [FINE] The user g_lazy99 has 2 accounts:
+[03-10 18:29:58]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-10 18:29:58]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-10 18:38:41]: [FINE] The user g_lazy99 has 2 accounts:
+[03-10 18:38:41]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-10 18:38:41]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-10 18:48:41]: [FINE] The user g_lazy99 has 2 accounts:
+[03-10 18:48:41]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-10 18:48:41]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-10 18:51:27]: [FINE] The user g_lazy99 has 2 accounts:
+[03-10 18:51:27]: [FINE] §7aooowishes, §ag_lazy99§7.
+[03-10 18:51:27]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-10 18:54:45]: [FINE] The user aooowishes has 2 accounts:
+[03-10 18:54:45]: [FINE] §7§aaooowishes§7, g_lazy99.
+[03-10 18:54:45]: [FINE] aooowishes logged in 94.77.146.150
+[03-10 18:56:51]: [FINE] The user g_lazy99 has 2 accounts:
+[03-10 18:56:51]: [FINE] §7§aaooowishes§7, §ag_lazy99§7.
+[03-10 18:56:51]: [FINE] g_lazy99 logged in 94.77.146.150
+[03-10 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-11 00:00:37]: [INFO] SQLite Setup finished
+[03-11 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-11 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-11 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-11 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-11 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-12 00:00:39]: [INFO] SQLite Setup finished
+[03-12 00:00:40]: [INFO] Hooked into LuckPerms!
+[03-12 00:00:40]: [INFO] Hooked successfully into Essentials
+[03-12 00:00:40]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-12 00:00:40]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-12 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-13 00:00:38]: [INFO] SQLite Setup finished
+[03-13 00:00:38]: [INFO] Hooked into LuckPerms!
+[03-13 00:00:38]: [INFO] Hooked successfully into Essentials
+[03-13 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-13 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-14 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-14 00:00:38]: [INFO] SQLite Setup finished
+[03-14 00:00:38]: [INFO] Hooked into LuckPerms!
+[03-14 00:00:38]: [INFO] Hooked successfully into Essentials
+[03-14 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-14 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-15 00:00:00]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-15 00:00:37]: [INFO] SQLite Setup finished
+[03-15 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-15 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-15 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-15 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-15 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-16 00:00:37]: [INFO] SQLite Setup finished
+[03-16 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-16 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-16 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-16 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-16 22:54:30]: [FINE] aooowishes logged in 94.77.160.177
+[03-16 23:18:04]: [FINE] aooowishes logged in 94.77.160.177
+[03-16 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-17 00:00:37]: [INFO] SQLite Setup finished
+[03-17 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-17 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-17 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-17 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-17 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-18 00:00:37]: [INFO] SQLite Setup finished
+[03-18 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-18 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-18 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-18 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-18 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-19 00:00:37]: [INFO] SQLite Setup finished
+[03-19 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-19 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-19 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-19 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-19 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-20 00:00:36]: [INFO] SQLite Setup finished
+[03-20 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-20 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-20 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-20 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-20 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-21 00:00:37]: [INFO] SQLite Setup finished
+[03-21 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-21 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-21 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-21 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-21 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-22 00:00:37]: [INFO] SQLite Setup finished
+[03-22 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-22 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-22 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-22 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-22 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-23 00:00:37]: [INFO] SQLite Setup finished
+[03-23 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-23 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-23 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-23 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-23 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-24 00:00:37]: [INFO] SQLite Setup finished
+[03-24 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-24 00:00:38]: [INFO] Hooked successfully into Essentials
+[03-24 00:00:38]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-24 00:00:38]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-24 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-25 00:00:37]: [INFO] SQLite Setup finished
+[03-25 00:00:37]: [INFO] Hooked into LuckPerms!
+[03-25 00:00:37]: [INFO] Hooked successfully into Essentials
+[03-25 00:00:37]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-25 00:00:37]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[03-25 23:59:59]: [INFO] AuthMe 5.6.0-bCUSTOM disabled!
+[03-26 00:00:39]: [INFO] SQLite Setup finished
+[03-26 00:00:39]: [INFO] Hooked into LuckPerms!
+[03-26 00:00:39]: [INFO] Hooked successfully into Essentials
+[03-26 00:00:39]: [INFO] Essentials spawn file not found: '/opt/server/plugins/Essentials/spawn.yml'
+[03-26 00:00:39]: [INFO] AuthMe 5.6.0 build n.CUSTOM successfully enabled!

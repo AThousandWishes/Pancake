@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769019531504
+  login: 1769018603125
+money: '0'
+last-account-name: taras_utka
+logoutlocation:
+  world: 018a8710-4cfc-4ae6-b7a2-3e9100baaa44
+  world-name: world
+  x: -47.02178661697335
+  y: 69.18451562262538
+  z: 3.5542877593907813
+  yaw: -169.501953125
+  pitch: -31.500104904174805

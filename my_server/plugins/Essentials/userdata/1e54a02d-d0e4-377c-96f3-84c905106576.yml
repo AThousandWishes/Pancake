@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 192.168.0.5
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768765002545
+  login: 1768764590624
+money: '0'
+last-account-name: test_player
+logoutlocation:
+  world: cb669101-9227-4bd3-aa26-042b8f7b5eef
+  world-name: world
+  x: -140.60309866990482
+  y: 65.0
+  z: 159.73330360044608
+  yaw: 174.1375732421875
+  pitch: 7.34997034072876
